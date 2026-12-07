@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor League — Dermaga FC Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #052e22; font-family: sans-serif; }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+  header { color: #f8fafc; text-align: center; padding: 10px 8px 2px; }
+  header h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
+  header h1 span { color: #facc15; }
+  header p { margin: 4px 0 8px; color: #a7f3d0; font-size: 14px; }
+  #game { display: block; background: #15803d; border: 3px solid #f8fafc; border-radius: 8px; }
+  footer { color: #a7f3d0; font-size: 12px; padding: 8px; text-align: center; max-width: 960px; }
+  footer b { color: #f8fafc; }
+</style>
+</head>
+<body>
+<header>
+  <h1>HARBOR LEAGUE <span>⚽</span> DERMAGA FC</h1>
+  <p>Harbor Gulls (teal) vs Dockside Rovers (amber) — 2-minute match, first to outscore wins.</p>
+</header>
+<canvas id="game" width="1052" height="660"></canvas>
+<footer>
+  <b>WASD / arrows</b> move &nbsp;·&nbsp; <b>X</b> pass &nbsp;·&nbsp; <b>Space</b> hold to charge, release to shoot
+  &nbsp;·&nbsp; <b>Shift</b> sprint (drains stamina) &nbsp;·&nbsp; <b>Tab / Q</b> switch player
+  &nbsp;·&nbsp; <b>Click a teammate</b> to pass to them &nbsp;·&nbsp; <b>R</b> restart after full-time &nbsp;·&nbsp; <b>M</b> mute.
+  Original game: procedural art, WebAudio synth sounds, no network requests.
+</footer>
+<script type="module">
+  import { startGame } from './src/main.js';
+  const canvas = document.getElementById('game');
+  startGame(canvas);
+</script>
+</body>
+</html>
